@@ -1,11 +1,27 @@
-(10)  ADWACTF  WEB (SQLI, EASY, 200 POINTS) ቻሌንጅ ("SQ-WHELL: NexaCorp")መግለጫው በግልጽ እንደሚለው፣ የመግቢያ ገጽ (login page) አለ እና ለ SQL Injection ተጋላጭ (vulnerable) ነው። አላማው የ SQL query በማጭበርበር (bypass በማድረግ) እንደ ሌላ ተጠቃሚ ወይም admin በመግባት ፍላጉን ማግኘት ነው።                                                                            
+(1)  ADWACTF
+
+
+
+
+(2)  ADWACTF
+
+
+
+(10)  ADWACTF
+
+WEB (SQLI, EASY, 200 POINTS) ቻሌንጅ ("SQ-WHELL: NexaCorp")መግለጫው በግልጽ እንደሚለው፣ የመግቢያ ገጽ (login page) አለ እና ለ SQL Injection ተጋላጭ (vulnerable) ነው። አላማው የ SQL query በማጭበርበር (bypass በማድረግ) እንደ ሌላ ተጠቃሚ ወይም admin በመግባት ፍላጉን ማግኘት ነው።                                                                            
 ገጹ ሲከፈት የ login form (ብዙውን ጊዜ username እና password ወይም email እና password) ያገኛል።
+#########
 በ Username (ወይም በሁለቱም ሳጥኖች) ላይ የተለመዱ SQL Injection Authentication Bypass payloads ይሞክር፦
 - ' OR '1'='1
 - admin' -- ወይም admin'#
 - admin' OR 1=1--
 - ' OR 1=1 LIMIT 1--
+#######
 የገጹን ኮድ (Source Code) መመርመር፦ በ browser ውስጥ Ctrl + U ተጭነህ ወይም F12 -> Elements / Console ከፍተህ በ Ctrl + F በመጠቀም AdwaCTF ወይም flag ብለህ ፈልግ (አንዳንድ ጊዜ በ HTML comment ወይም በ JavaScript ውስጥ ይደበቃል)።   
 Search inventory ላይ SQL Injection መሞከር፦ የመፈለጊያ ሳጥኑ (Search term) ላይ ' OR '1'='1 ወይም ' በመጻፍ Search ስትል የ database መልዕክት ወይም ተጨማሪ ረድፎች (rows) ይመጡ እንደሆነ ተመልከት (የቻሌንጁ ስም SQ-WHELL እና መግለጫው sql queries ስለሚሉ፣ የ search query-ውም ለ SQLi ተጋላጭ ሊሆን ይችላል)።   
 Network / API መመልከት፦ F12 -> Network tab ከፍተህ Search ስትጫን የሚላከውን request እና የሚመጣውን response ተመልከት።   
 Dashboard / Cookies / Local Storage መፈተሽ፦ ወደ Dashboard (dashboard.html) በመመለስ በ F12 -> Application ስር Local Storage፣ Session Storage ወይም Cookies ውስጥ የተቀመጠ ነገር ካለ ተመልከት።
+##########
+
+(11)  ADWACTF
